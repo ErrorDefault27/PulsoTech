@@ -1,0 +1,12 @@
+{
+  "name": "pulsotech",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/local.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

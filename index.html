@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101016">
+  <meta name="description" content="Compare ofertas de hardware e periféricos e consulte o histórico de preços. Compare a oferta com a média diária dos últimos 30 dias.">
+  <title>PulsoTech — Radar de ofertas</title>
+  <link rel="icon" href="assets/pulso.svg"><link rel="stylesheet" href="estilo.css">
+  <script defer src="promocoes.js"></script><script defer src="promocoes-arquivo.js"></script><script defer src="mercado.js"></script><script defer src="dados.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header class="top"><div class="shell top-inner">
+  <a href="#radar" class="brand" aria-label="PulsoTech, início"><img src="assets/pulso.svg" width="35" height="35" alt=""><span>Pulso<span>Tech</span></span></a>
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="#radar" data-nav="radar"><i data-icon="radar"></i>Explorar</a>
+    <a href="#historico" data-nav="historico"><i data-icon="chart"></i>Histórico</a>
+  </nav>
+  <label class="search"><i data-icon="search"></i><input id="search" maxlength="100" enterkeyhint="search" type="search" autocomplete="off" placeholder="Buscar nas lojas..." aria-label="Buscar produto"><kbd>/</kbd></label>
+</div></header>
+<main id="principal" class="shell" tabindex="-1"><div id="view" aria-busy="true"><p class="loading">Carregando o radar…</p></div></main>
+<footer class="shell footer"><span><i data-icon="pulse"></i> PulsoTech</span><button type="button" id="data-note"><i data-icon="info"></i> Sobre os preços</button></footer>
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>Ative o JavaScript para usar os filtros e consultar o histórico de preços.</noscript>
+</body></html>

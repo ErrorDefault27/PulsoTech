@@ -1,0 +1,26 @@
+PulsoTech — créditos visuais
+
+Capa: ilustração gerada para o projeto. As imagens de catálogo identificam os produtos. Os preços e os históricos de demonstração são simulados pelo PulsoTech e não são dados dessas páginas.
+
+Placa de vídeo MSI
+https://es-store.msi.com/cdn/shop/files/tarjeta-grafica-msi-nvidia-rtx-5060-8g-ventus-2x-oc-3.png?crop=center&height=1500&v=1747643325&width=1500
+
+AMD Ryzen 7 5700X
+https://arteus.pe/cdn/shop/files/100-100000926WOF_800x.jpg?v=1750888537
+
+Logitech G305
+https://static.kadri.com.br/produto/multifotos/101369-2-MAIN.png
+
+HyperX Alloy Origins Core
+https://wondercris.com/cdn/shop/files/21fc8c19-c116-4c88-b6ed-fe45b5394895.jpg?v=1719132527
+
+ASUS TUF Gaming B550M-Plus
+https://cpc.farnell.com/productimages/large/en_GB/CS35976-40.jpg
+
+Kingston NV3
+https://cdn.dooca.store/151246/products/3luverfov3ryvsoamkmsp7yv31ls0umjqcmp_640x640%2Bfill_ffffff.jpg?v=1768006033&webp=0
+
+Tipografia: DM Sans, Google Fonts, SIL Open Font License. Consulte font-license.txt.
+
+Notebook ASUS TUF Gaming F16 — imagem de referência da família.
+https://br.store.asus.com/notebook-asus-tuf-gaming-f16-fx608jmr-rv260w-jaeger-gray.html
